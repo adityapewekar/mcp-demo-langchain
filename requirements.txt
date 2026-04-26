@@ -1,0 +1,4 @@
+langchain_openai
+langchain-mcp-adapters
+mcp
+langgraph
